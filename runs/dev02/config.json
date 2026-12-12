@@ -1,0 +1,19 @@
+{
+  "args": {
+    "n": 2048,
+    "batch": 32,
+    "epochs": 15,
+    "seed": 17,
+    "eval_n": 256,
+    "out": "runs/dev02",
+    "models": [
+      "J"
+    ]
+  },
+  "torch": "2.8.0+cu129",
+  "python": "3.9.23 (main, Jun  5 2025, 13:25:08) [MSC v.1929 64 bit (AMD64)]",
+  "gpu": "NVIDIA GeForce RTX 3060",
+  "cuda": "12.9",
+  "pilot.py": "d2d9197c6e93619c9784d1276d6f7cf87d2524191ccaeb523dc7ce245cadd582",
+  "trajectories.py": "112ff42591c96cc402f70db7cfed627d1037a7f455531f03b4219ad95d8bc2e5"
+}

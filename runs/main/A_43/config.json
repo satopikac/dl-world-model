@@ -1,0 +1,12 @@
+{
+  "kind": "A",
+  "seed": 43,
+  "n": 20000,
+  "batch": 64,
+  "epochs": 30,
+  "torch": "2.8.0+cu129",
+  "gpu": "NVIDIA GeForce RTX 3060",
+  "train.py": "70bd14b27280a99721502991d298c20aadabb391499f5b675f167b2150e63207",
+  "pilot.py": "d2d9197c6e93619c9784d1276d6f7cf87d2524191ccaeb523dc7ce245cadd582",
+  "trajectories.py": "112ff42591c96cc402f70db7cfed627d1037a7f455531f03b4219ad95d8bc2e5"
+}

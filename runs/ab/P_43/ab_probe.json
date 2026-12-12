@@ -1,0 +1,28 @@
+{
+  "kind": "P",
+  "seed": 43,
+  "checkpoint_sha256": "76f3a92fca258072f845348d5fa2f92db7d3ea709bdbc8d5e5fb9bce84d09434",
+  "auc": {
+    "fixed_id": 0.507498,
+    "random_id": 0.567052,
+    "transfer_id": 0.485702,
+    "fixed_fast": 0.492008,
+    "random_fast": 0.570724,
+    "transfer_fast": 0.49485
+  },
+  "code_sha256": {
+    "ab_eval.py": "e550637e68782a67d11c99b6b4518600fd2fba002f8105ffa55f90efe042e72e",
+    "ab_train.py": "66db52e37d6707714b3232b8d37820511267dda1d9d93ebef8d9389651b26d84",
+    "pilot.py": "d2d9197c6e93619c9784d1276d6f7cf87d2524191ccaeb523dc7ce245cadd582",
+    "evaluate.py": "41acc1734f790127db65a8a3575f45cf9f065cd64b20ea5ae2c6aed621b305fc",
+    "trajectories.py": "112ff42591c96cc402f70db7cfed627d1037a7f455531f03b4219ad95d8bc2e5"
+  },
+  "main_max_abs_diff": {
+    "fde": 0.0,
+    "ade": 0.0,
+    "velocity": 0.0,
+    "prob": 0.0
+  },
+  "seconds": 6.953,
+  "peak_MiB": 399
+}

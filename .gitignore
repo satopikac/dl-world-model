@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.zip
+*.tmp
+runs/abcheck/
+runs/check/
+runs/**/latest.pt
+!runs/ab/W2_17/latest.pt
+runs/main/backgrounds.npz
+audit/*.png
+audit/*.log

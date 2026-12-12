@@ -1,0 +1,72 @@
+{
+  "smoke": true,
+  "seed": 17,
+  "selection_seed": 1212,
+  "seconds_per_example": 5.5,
+  "order": [
+    {
+      "sample": "id-5",
+      "fast": false,
+      "bg": "A",
+      "selection": "固定随机样本",
+      "contact": 8.346617698669434,
+      "speed": 2.815859079360962
+    },
+    {
+      "sample": "id-22",
+      "fast": false,
+      "bg": "A",
+      "selection": "固定随机样本",
+      "contact": null,
+      "speed": 3.176471710205078
+    },
+    {
+      "sample": "fast-38",
+      "fast": true,
+      "bg": "A",
+      "selection": "固定随机样本",
+      "contact": 9.900981903076172,
+      "speed": 3.810767412185669
+    },
+    {
+      "sample": "fast-38",
+      "fast": true,
+      "bg": "B",
+      "selection": "同轨迹换背景",
+      "contact": 9.900981903076172,
+      "speed": 3.810767412185669
+    },
+    {
+      "sample": "fast-44",
+      "fast": true,
+      "bg": "A",
+      "selection": "固定随机样本",
+      "contact": null,
+      "speed": 3.896280527114868
+    },
+    {
+      "sample": "fast-44",
+      "fast": true,
+      "bg": "B",
+      "selection": "同轨迹换背景",
+      "contact": null,
+      "speed": 3.896280527114868
+    },
+    {
+      "sample": "fast-56",
+      "fast": true,
+      "bg": "A",
+      "selection": "按 J 末帧误差选取  P50",
+      "contact": 8.335352897644043,
+      "speed": 4.395556449890137
+    },
+    {
+      "sample": "fast-9",
+      "fast": true,
+      "bg": "A",
+      "selection": "按 J 末帧误差选取  P90",
+      "contact": 8.072566986083984,
+      "speed": 4.008243083953857
+    }
+  ]
+}

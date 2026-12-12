@@ -1,0 +1,81 @@
+J 17 id A collision FDE 3.8247 noncollision FDE 3.1121
+J 17 id B collision FDE 3.8283 noncollision FDE 3.1156
+J 17 fast A collision FDE 8.5635 noncollision FDE 6.4426
+J 17 fast B collision FDE 8.5622 noncollision FDE 6.4448
+Evaluation complete runs\main\J_17 31.047 s
+Jplus 17 id A collision FDE 3.8024 noncollision FDE 3.1114
+Jplus 17 id B collision FDE 3.8049 noncollision FDE 3.1164
+Jplus 17 fast A collision FDE 8.526 noncollision FDE 6.4501
+Jplus 17 fast B collision FDE 8.5247 noncollision FDE 6.451
+Evaluation complete runs\main\Jplus_17 31.281 s
+A 17 id A collision FDE 12.9664 noncollision FDE 11.5595
+A 17 id B collision FDE 12.8961 noncollision FDE 11.5978
+A 17 fast A collision FDE 16.6693 noncollision FDE 14.5141
+A 17 fast B collision FDE 16.6542 noncollision FDE 14.5117
+Evaluation complete runs\main\A_17 33.485 s
+P 17 id A collision FDE 12.9715 noncollision FDE 11.6765
+P 17 id B collision FDE 13.117 noncollision FDE 11.9311
+P 17 fast A collision FDE 16.6677 noncollision FDE 14.4986
+P 17 fast B collision FDE 16.7991 noncollision FDE 14.7182
+Evaluation complete runs\main\P_17 32.36 s
+W 17 id A collision FDE 3.3116 noncollision FDE 3.205
+W 17 id B collision FDE 3.4002 noncollision FDE 3.0721
+W 17 fast A collision FDE 7.0495 noncollision FDE 6.394
+W 17 fast B collision FDE 7.0315 noncollision FDE 6.1615
+Evaluation complete runs\main\W_17 29.625 s
+media\motion.mp4
+media\decoder.mp4
+5 runs, 7 contrasts -> results\report.md
+J 29 id A collision FDE 11.8862 noncollision FDE 10.351
+J 29 id B collision FDE 11.8856 noncollision FDE 10.3524
+J 29 fast A collision FDE 15.9039 noncollision FDE 13.7177
+J 29 fast B collision FDE 15.9063 noncollision FDE 13.7167
+Evaluation complete runs\main\J_29 27.656 s
+Jplus 29 id A collision FDE 11.9066 noncollision FDE 10.3355
+Jplus 29 id B collision FDE 11.9095 noncollision FDE 10.3367
+Jplus 29 fast A collision FDE 15.9196 noncollision FDE 13.7129
+Jplus 29 fast B collision FDE 15.9179 noncollision FDE 13.7115
+Evaluation complete runs\main\Jplus_29 31.25 s
+A 29 id A collision FDE 12.982 noncollision FDE 11.6965
+A 29 id B collision FDE 12.8734 noncollision FDE 11.6212
+A 29 fast A collision FDE 16.7121 noncollision FDE 14.5697
+A 29 fast B collision FDE 16.6307 noncollision FDE 14.5197
+Evaluation complete runs\main\A_29 32.188 s
+P 29 id A collision FDE 12.9218 noncollision FDE 11.6596
+P 29 id B collision FDE 12.9842 noncollision FDE 11.7268
+P 29 fast A collision FDE 16.6605 noncollision FDE 14.5399
+P 29 fast B collision FDE 16.6335 noncollision FDE 14.594
+Evaluation complete runs\main\P_29 33.047 s
+W 29 id A collision FDE 2.59 noncollision FDE 2.7361
+W 29 id B collision FDE 2.6193 noncollision FDE 2.6487
+W 29 fast A collision FDE 6.0445 noncollision FDE 4.9259
+W 29 fast B collision FDE 6.0819 noncollision FDE 4.7482
+Evaluation complete runs\main\W_29 29.344 s
+10 runs, 7 contrasts -> results\report.md
+J 43 id A collision FDE 3.9398 noncollision FDE 3.1054
+J 43 id B collision FDE 3.941 noncollision FDE 3.1065
+J 43 fast A collision FDE 8.7474 noncollision FDE 6.6402
+J 43 fast B collision FDE 8.7537 noncollision FDE 6.6434
+Evaluation complete runs\main\J_43 27.625 s
+Jplus 43 id A collision FDE 3.9727 noncollision FDE 3.1026
+Jplus 43 id B collision FDE 3.9744 noncollision FDE 3.1051
+Jplus 43 fast A collision FDE 8.8017 noncollision FDE 6.6528
+Jplus 43 fast B collision FDE 8.8093 noncollision FDE 6.6561
+Evaluation complete runs\main\Jplus_43 31.703 s
+A 43 id A collision FDE 12.9582 noncollision FDE 11.6453
+A 43 id B collision FDE 12.943 noncollision FDE 11.6145
+A 43 fast A collision FDE 16.6952 noncollision FDE 14.5802
+A 43 fast B collision FDE 16.6783 noncollision FDE 14.5272
+Evaluation complete runs\main\A_43 32.485 s
+P 43 id A collision FDE 12.9953 noncollision FDE 11.6517
+P 43 id B collision FDE 13.2704 noncollision FDE 11.9481
+P 43 fast A collision FDE 16.6578 noncollision FDE 14.5173
+P 43 fast B collision FDE 16.8236 noncollision FDE 14.7373
+Evaluation complete runs\main\P_43 32.297 s
+W 43 id A collision FDE 3.3678 noncollision FDE 3.0091
+W 43 id B collision FDE 3.3192 noncollision FDE 2.8984
+W 43 fast A collision FDE 7.0856 noncollision FDE 6.2229
+W 43 fast B collision FDE 7.0796 noncollision FDE 6.0399
+Evaluation complete runs\main\W_43 7.734 s
+15 runs, 7 contrasts -> results\report.md
+All complete

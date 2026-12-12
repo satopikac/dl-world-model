@@ -1,0 +1,30 @@
+warning: unknown font family: latin modern mono
+    ┌─ \\?\D:\Coding\dl\blind-cvpr\cvpr2022.typ:327:27
+    │
+327 │   show raw: set text(font: font-family-mono, size: font-size.normal)
+    │                            ^^^^^^^^^^^^^^^^
+
+warning: unknown font family: new computer modern mono
+    ┌─ \\?\D:\Coding\dl\blind-cvpr\cvpr2022.typ:327:27
+    │
+327 │   show raw: set text(font: font-family-mono, size: font-size.normal)
+    │                            ^^^^^^^^^^^^^^^^
+
+warning: unknown font family: nimbus mono ps
+    ┌─ \\?\D:\Coding\dl\blind-cvpr\cvpr2022.typ:364:28
+    │
+364 │   show link: set text(font: font-family-link, fill: color.link)
+    │                             ^^^^^^^^^^^^^^^^
+
+warning: unknown font family: latin modern mono
+    ┌─ \\?\D:\Coding\dl\blind-cvpr\cvpr2022.typ:364:28
+    │
+364 │   show link: set text(font: font-family-link, fill: color.link)
+    │                             ^^^^^^^^^^^^^^^^
+
+warning: unknown font family: new computer modern mono
+    ┌─ \\?\D:\Coding\dl\blind-cvpr\cvpr2022.typ:364:28
+    │
+364 │   show link: set text(font: font-family-link, fill: color.link)
+    │                             ^^^^^^^^^^^^^^^^
+
