@@ -1,0 +1,15 @@
+{
+  "architecture": "transformer",
+  "kind": "P",
+  "seed": 29,
+  "n": 50000,
+  "batch": 256,
+  "epochs": 50,
+  "torch": "2.11.0+cu128",
+  "gpu": "NVIDIA A800-SXM4-80GB",
+  "train.py": "939db0c9962a4003235c29dc136dcd69217a1e74ea92a63d384ba2868e9629ae",
+  "pilot.py": "6089b5d819b5a5b2a8151abb5c2bfbb95051d90e135fdeb72af3f50c672bab4a",
+  "trajectories.py": "0a4b87e02c022f5efdd738bfafd978d10903d23ab09149470a03aa1f170557d4",
+  "validation100.py": "df3b53b40e4d2144862f6d6bb55f1987b75a3084d86c3d63edd8b3b4682dbd3c",
+  "evaluate.py": "b2ca35e3e413e394ae11f7a96bd67f3489d5d894ef8e0df5249d41a2b5256430"
+}
