@@ -1,0 +1,21 @@
+<!doctype html><html lang=zh><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>看见碰撞之前 · 逐帧对照</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#0c1d2c;color:#eef6fc;font:16px/1.65 system-ui,sans-serif}main{max-width:1540px;margin:auto;padding:2.5vw}h1{font-size:27px;margin:0}p{color:#abc2d6;margin:6px 0 14px}.row{display:flex;gap:12px;flex-wrap:wrap;align-items:center}button{background:#1e374b;color:white;border:1px solid #456173;border-radius:9px;padding:8px 15px;font:inherit;cursor:pointer}button.on,#play{background:#6ce0c4;color:#092635}section{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:20px 0}video{width:100%;display:block;border:1px solid #345267;border-radius:12px}input{accent-color:#6ce0c4;flex:1;min-width:150px}output{width:240px;text-align:right;color:#6ce0c4}a{color:#6ce0c4}details{margin-top:20px}h2{font-size:16px;color:#b9d1e6}@media(max-width:950px){section{grid-template-columns:1fr}main{padding:18px}output{text-align:left}}
+</style><main><h1>看见碰撞之前　双球世界模型对照</h1>
+<p>选择同一条高速轨迹，比较像素解码和坐标读出。前 6 帧为已知观测，后 10 帧由模型预测。</p>
+<nav class=row id=cases></nav>
+<section><div><video id=a muted playsinline preload=auto src="decoder.mp4"></video><h2>左至右为真值、普通像素、分阶段自编码、前景加权</h2></div><div><video id=b muted playsinline preload=auto src="trajectories.mp4"></video><h2>左至右为真值、联合表征、跨背景一致性、前景加权</h2></div></section>
+<div class=row><button id=play>播放</button><button id=prev>上一帧</button><button id=next>下一帧</button><input aria-label="预测帧" type=range min=0 max=15 value=0 id=frame><output id=status></output></div>
+<details open><summary>怎样阅读两段视频</summary><p>上排为 GRU，下排为 Transformer。左侧视频直接显示像素解码器输出，右侧视频由独立线性探针读出双球坐标再绘制。两侧都展示前景加权模型 W，可比较其像素与轨迹是否吻合。空心圈表示真实球心所在位置，实心球表示读出位置。末帧多停留 1.3 秒，便于比较。</p>
+<p>四条样本来自常规背景 A 的高速碰撞测试集。按 GRU W 的末帧误差从低到高排列，取第 10、50、90、99 百分位附近的轨迹。所标百分位只适用于 GRU W。</p></details>
+<a href=../report/main.pdf>查看项目报告</a>　 <a href=decoder.mp4>单独播放像素视频</a>　 <a href=trajectories.mp4>单独播放轨迹视频</a>
+<script>
+const el=id=>document.getElementById(id),v=el('a'),u=el('b'),slider=el('frame'),ids=[285,1750,1972,781];let scene=0,step=0;
+function stop(){v.pause();u.pause();el('play').textContent='播放'}
+function show(){scene=Math.min(3,Math.floor((v.currentTime+.001)/9.3));step=Math.min(15,Math.floor((v.currentTime+.001-scene*9.3)*2));slider.value=step;el('status').textContent='样本 '+ids[scene]+'　'+(step<6?'观测':'预测')+'　t = '+step;Array.from(el('cases').children).forEach((x,i)=>x.classList.toggle('on',i===scene))}
+function jump(s,f){stop();v.currentTime=u.currentTime=s*9.3+.5*f+.04;show()}
+ids.forEach((id,i)=>{let x=document.createElement('button');x.textContent='样本 '+id+'　P'+[10,50,90,99][i];x.onclick=()=>jump(i,0);el('cases').append(x)});
+el('play').onclick=async()=>{if(!v.paused)return stop();if(v.ended)jump(0,0);u.currentTime=v.currentTime;await Promise.all([v.play(),u.play()]);el('play').textContent='暂停'};
+el('prev').onclick=()=>jump(scene,Math.max(0,step-1));el('next').onclick=()=>jump(scene,Math.min(15,step+1));slider.oninput=()=>jump(scene,+slider.value);
+v.onended=stop;v.ontimeupdate=()=>{if(!v.paused&&Math.abs(v.currentTime-u.currentTime)>.12)u.currentTime=v.currentTime;show()};show()
+</script><p><a href="all-models.mp4">Six-way comparison · Truth / CV / P / J / J+ / W</a></p></main></html>

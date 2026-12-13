@@ -1,7 +1,7 @@
 # 从像素预测到潜在表征预测
 ## 自监督视频世界模型的双球碰撞外推实验
 
-**[新机器交接与断点](HANDOFF.md) · [完整对话](CONVERSATION.md) · [最新双栏报告](course-detailed.pdf)**
+**[新机器交接与断点](HANDOFF.md) · [完整对话](CONVERSATION.md) · [原版双栏报告](course-detailed.pdf)**
 
 扩展 A/B 已暂停。以下是主实验说明，复现时请先阅读交接文档。
 
