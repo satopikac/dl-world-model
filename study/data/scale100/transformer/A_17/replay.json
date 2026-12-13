@@ -1,0 +1,20 @@
+{
+  "sha256": "7a5628a78fcda6b42b883c8c968e633eddde669db12adf8a3dbe9cc6102b16a8",
+  "torch": "2.11.0+cu128",
+  "probe_seed": 917,
+  "split": 102,
+  "keys": [
+    "loc",
+    "pred",
+    "mlp",
+    "prob",
+    "static_prob",
+    "shuffled_prob",
+    "random_prob",
+    "shuffled"
+  ],
+  "max_abs_delta": 0.0,
+  "mean_abs_delta": 0.0,
+  "batch64_ms": 17.737038085469976,
+  "per_video_ms": 0.2771412200854684
+}

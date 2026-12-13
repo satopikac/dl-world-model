@@ -1,0 +1,15 @@
+{
+  "architecture": "gru",
+  "kind": "A",
+  "seed": 17,
+  "n": 50000,
+  "batch": 256,
+  "epochs": 50,
+  "torch": "2.11.0+cu128",
+  "gpu": "NVIDIA A800-SXM4-80GB",
+  "train.py": "0c62e509a3edde862329df1f866483794922dfa16d5120b3876a90392c29a29b",
+  "pilot.py": "42cc3c3aa074b295728fa9e639121d92c881ff86d2603233f5c00e58bbeb2edc",
+  "trajectories.py": "0a4b87e02c022f5efdd738bfafd978d10903d23ab09149470a03aa1f170557d4",
+  "validation100.py": "df3b53b40e4d2144862f6d6bb55f1987b75a3084d86c3d63edd8b3b4682dbd3c",
+  "evaluate.py": "3d5e431be670cf1e3f57e45d5d1643d3af630a47068ea0c7f964e786f2b0818b"
+}
